@@ -260,3 +260,6 @@ com.camera.camera2.extensions.*
 ###################################################
 # Xiaomi Extensions
 com.xiaomi.extensions.*
+
+# Xiaomi IMS extension in mediatek-ims-common.jar
+com\.xiaomi\.ims
